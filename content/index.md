@@ -10,6 +10,7 @@ See the [documentation](https://quartz.jzhao.xyz) for how to get started.
 - [[German]]
 - [[Kurdish]]
 - [[Persian]]
+- [[Italian]]
 
 
 $$y=x^2$$
