@@ -11,6 +11,7 @@ See the [documentation](https://quartz.jzhao.xyz) for how to get started.
 - [[Kurdish]]
 - [[Persian]]
 - [[Italian]]
+- [[Turkish]]
 
 
 $$y=x^2$$
