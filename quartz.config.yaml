@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
+  # pageTitle: Quartz 5
   pageTitle: کریم احسنی
   pageTitleSuffix: ""
   enableSPA: true
@@ -13,11 +14,14 @@ configuration:
     - templates
     - .obsidian
   theme:
-    fontOrigin: googleFonts
+    # fontOrigin: googleFonts
+    fontOrigin: local
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      # header: Schibsted Grotesk
+      header: IRANYekanXVFaNumVF
+      # body: Source Sans Pro
+      body: IRANYekanXVFaNumVF
       code: IBM Plex Mono
     colors:
       lightMode:
@@ -142,7 +146,7 @@ plugins:
   - source: "@quartz-community/favicon"
     enabled: true
   - source: "@quartz-community/og-image"
-    enabled: true
+    enabled: false
   - source: "@quartz-community/cname"
     enabled: true
   - source: "@quartz-community/canvas-page"
